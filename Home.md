@@ -11,4 +11,6 @@
 
 # Модель хранения данных 
 ***
+![Модель 1](https://github.com/moevm/nosql-2017-limited_ingridients/blob/master/Модель%20№1.PNG)
 
+![Модель №2](https://github.com/moevm/nosql-2017-limited_ingridients/blob/master/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%E2%84%962.PNG?raw=true)
